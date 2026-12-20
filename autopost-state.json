@@ -1625,7 +1625,8 @@
     "v|it|it-dmarc-spf-generator-v1|2026-12-18T12:00:00": "extension-csv",
     "v|ar|ar-email-signature-generator-v1|2026-12-18T18:00:00": "extension-csv",
     "v|en|en-css-minifier-v3|2026-12-19T12:00:00": "extension-csv",
-    "v|es|es-css-minifier-v3|2026-12-19T18:00:00": "extension-csv"
+    "v|es|es-css-minifier-v3|2026-12-19T18:00:00": "extension-csv",
+    "v|de|de-css-minifier-v3|2026-12-20T12:00:00": "extension-csv"
   },
   "boards": {
     "Denwix Sandbox Test": "248120329409879791",
