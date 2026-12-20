@@ -1,0 +1,14 @@
+# Allowlist: sirf ye files GitHub par jati hain. secrets\, videos, Chrome profiles kabhi nahi.
+/*
+!/.gitignore
+!/.github/
+!/autopost.js
+!/pins-videos.json
+!/autopost-state.json
+!/autopost.log
+!/pinterest-token.enc
+!/csv/
+/csv/**/*
+!/csv/*/
+!/csv/upload-*.csv
+!/csv/*/upload-*.csv

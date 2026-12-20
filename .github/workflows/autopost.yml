@@ -1,0 +1,32 @@
+name: Pinterest autopost
+on:
+  schedule:
+    - cron: '7 * * * *'      # har ghante (UTC), pins :00 par due hoti hain
+  workflow_dispatch:
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Post due pins
+        run: node autopost.js
+        env:
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_TOKEN_KEY: ${{ secrets.PINTEREST_TOKEN_KEY }}
+      - name: Save state, log and token
+        if: always()
+        run: |
+          git config user.name "denwix-autopost"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add autopost-state.json autopost.log pinterest-token.enc
+          git diff --cached --quiet || (git commit -q -m "autopost run" && git push -q)
