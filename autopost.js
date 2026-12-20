@@ -411,6 +411,10 @@ if (require.main === module) (async () => {
     if (cmd === 'auth') await auth(readEnv());
     else if (cmd === 'test') await test();
     else if (cmd === 'test-video') await testVideo();
+    else if (cmd === 'check') {   // sirf padhta hai: token + API connection
+      const me = await api(await accessToken(readEnv()), 'GET', '/user_account');
+      log(`CHECK OK: ${me.username} (${me.account_type})`);
+    }
     else if (cmd === 'status') status();
     else await run(process.argv.includes('--dry-run'));
   } catch (e) { log('ERROR ' + e.message); process.exitCode = 1; }
