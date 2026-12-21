@@ -1627,7 +1627,8 @@
     "v|en|en-css-minifier-v3|2026-12-19T12:00:00": "extension-csv",
     "v|es|es-css-minifier-v3|2026-12-19T18:00:00": "extension-csv",
     "v|de|de-css-minifier-v3|2026-12-20T12:00:00": "extension-csv",
-    "v|fr|fr-css-minifier-v3|2026-12-20T18:00:00": "extension-csv"
+    "v|fr|fr-css-minifier-v3|2026-12-20T18:00:00": "extension-csv",
+    "v|it|it-dmarc-spf-generator-v2|2026-12-21T12:00:00": "extension-csv"
   },
   "boards": {
     "Denwix Sandbox Test": "248120329409879791",
