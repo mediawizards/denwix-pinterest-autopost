@@ -190,7 +190,21 @@
     "https://denwix.com/wp-content/uploads/pins/de/ssl-checker-54.jpg|2026-12-24T17:00:00": "248120260718226930",
     "https://denwix.com/wp-content/uploads/pins/fr/ssl-checker-54.jpg|2026-12-24T17:00:00": "248120260718226931",
     "https://denwix.com/wp-content/uploads/pins/it/ssl-checker-54.jpg|2026-12-24T17:00:00": "248120260718226932",
-    "https://denwix.com/wp-content/uploads/pins/ar/ssl-checker-54.jpg|2026-12-24T17:00:00": "248120260718226934"
+    "https://denwix.com/wp-content/uploads/pins/ar/ssl-checker-54.jpg|2026-12-24T17:00:00": "248120260718226934",
+    "v|en|en-dmarc-spf-generator-v2|2026-12-25T12:00:00": "248120260718230361",
+    "v|es|es-dmarc-spf-generator-v2|2026-12-25T18:00:00": "248120260718230381",
+    "https://denwix.com/wp-content/uploads/pins/en/qr-code-generator-05.jpg|2026-12-25T05:00:00": "248120260718230383",
+    "https://denwix.com/wp-content/uploads/pins/es/qr-code-generator-05.jpg|2026-12-25T05:00:00": "248120260718230384",
+    "https://denwix.com/wp-content/uploads/pins/de/qr-code-generator-05.jpg|2026-12-25T05:00:00": "248120260718230386",
+    "https://denwix.com/wp-content/uploads/pins/fr/qr-code-generator-05.jpg|2026-12-25T05:00:00": "248120260718230387",
+    "https://denwix.com/wp-content/uploads/pins/it/qr-code-generator-05.jpg|2026-12-25T05:00:00": "248120260718230389",
+    "https://denwix.com/wp-content/uploads/pins/ar/qr-code-generator-05.jpg|2026-12-25T05:00:00": "248120260718230390",
+    "https://denwix.com/wp-content/uploads/pins/en/seo-checker-54.jpg|2026-12-25T08:00:00": "248120260718230392",
+    "https://denwix.com/wp-content/uploads/pins/es/seo-checker-54.jpg|2026-12-25T08:00:00": "248120260718230394",
+    "https://denwix.com/wp-content/uploads/pins/de/seo-checker-54.jpg|2026-12-25T08:00:00": "248120260718230397",
+    "https://denwix.com/wp-content/uploads/pins/fr/seo-checker-54.jpg|2026-12-25T08:00:00": "248120260718230399",
+    "https://denwix.com/wp-content/uploads/pins/it/seo-checker-54.jpg|2026-12-25T08:00:00": "248120260718230401",
+    "https://denwix.com/wp-content/uploads/pins/ar/seo-checker-54.jpg|2026-12-25T08:00:00": "248120260718230403"
   },
   "failed": {
     "https://denwix.com/wp-content/uploads/pins/en/xml-sitemap-generator-01.jpg|2026-11-07T08:00:00": 1,
@@ -354,9 +368,7 @@
     "https://denwix.com/wp-content/uploads/pins/de/meta-tag-generator-05.jpg|2026-12-17T08:00:00": 95,
     "https://denwix.com/wp-content/uploads/pins/de/lsi-keyword-generator-53.jpg|2026-12-17T11:00:00": 95,
     "https://denwix.com/wp-content/uploads/pins/de/serp-snippet-preview-05.jpg|2026-12-17T14:00:00": 95,
-    "https://denwix.com/wp-content/uploads/pins/de/readability-score-checker-53.jpg|2026-12-17T17:00:00": 95,
-    "v|en|en-dmarc-spf-generator-v2|2026-12-25T12:00:00": 1,
-    "v|es|es-dmarc-spf-generator-v2|2026-12-25T18:00:00": 1
+    "https://denwix.com/wp-content/uploads/pins/de/readability-score-checker-53.jpg|2026-12-17T17:00:00": 95
   },
   "skipped": {
     "https://denwix.com/wp-content/uploads/pins/en/seo-checker-01.jpg|2026-11-06T05:00:00": "2026-11-08T05:28:08.387Z",
