@@ -1,17 +1,3 @@
-2026-11-16T13:58:55.957Z FAIL [en] Free CPM CPC Calculator: Tired of redoing the same ad math?: fetch failed
-2026-11-16T13:58:59.970Z FAIL [es] Calcular CPM: gratis y sin registro: fetch failed
-2026-11-16T13:59:14.661Z FAIL [de] CPM-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T13:59:18.678Z FAIL [fr] Calculateur de CPM : gratuit et sans inscription: fetch failed
-2026-11-16T13:59:33.381Z FAIL [it] Calcolatore CPM: gratis e senza registrazione: fetch failed
-2026-11-16T13:59:37.395Z FAIL [ar] حاسبة CPM: مجاني وبدون تسجيل: fetch failed
-2026-11-16T14:28:16.042Z SKIP (bohat purani) [en] Free Conversion Rate Calculator: Visitors. Conversions. Rate. That simple!
-2026-11-16T14:28:16.222Z SKIP (bohat purani) [es] Calcular tasa de conversión: gratis y sin registro
-2026-11-16T14:28:16.271Z SKIP (bohat purani) [de] Conversion-Rate-Rechner: kostenlos und ohne Anmeldung
-2026-11-16T14:28:16.271Z SKIP (bohat purani) [fr] Calculateur de taux de conversion : gratuit et sans inscription
-2026-11-16T14:28:16.272Z SKIP (bohat purani) [it] Calcolatore del tasso di conversione: gratis e senza registrazione
-2026-11-16T14:28:16.272Z SKIP (bohat purani) [ar] حاسبة معدل التحويل: مجاني وبدون تسجيل
-2026-11-16T14:28:18.317Z Abhi Trial access hai: Pinterest asli pins nahi banane deta. Standard access ka intezar.
-2026-11-16T14:58:13.011Z Abhi Trial access hai: Pinterest asli pins nahi banane deta. Standard access ka intezar.
 2026-11-16T15:28:25.937Z FAIL [en] Free CPM CPC Calculator: Tired of redoing the same ad math?: fetch failed
 2026-11-16T15:28:35.898Z FAIL [es] Calcular CPM: gratis y sin registro: fetch failed
 2026-11-16T15:28:54.245Z FAIL [de] CPM-Rechner: kostenlos und ohne Anmeldung: fetch failed
@@ -4997,3 +4983,17 @@
 2026-12-26T07:44:31.343Z OK [fr] Le Compteur de mots des pros, gratuit  -> https://www.pinterest.com/pin/248120260718226451/
 2026-12-26T07:44:36.581Z OK [it] Il Contatore di parole dei professionisti, gratis  -> https://www.pinterest.com/pin/248120260718226454/
 2026-12-26T07:44:41.717Z OK [ar] عدّاد الكلمات الذي يستخدمه المحترفون، مجاناً  -> https://www.pinterest.com/pin/248120260718226455/
+2026-12-26T09:41:43.628Z FAIL [en] Free DMARC SPF Generator: Get your result in seconds: video download https://denwix.com/wp-content/uploads/videos/en-dmarc-spf-generator-v2.mp4 -> 403
+2026-12-26T09:41:50.951Z FAIL [es] DMARC generator gratis: Obtén el resultado en segundos: video download https://denwix.com/wp-content/uploads/videos/es-dmarc-spf-generator-v2.mp4 -> 403
+2026-12-26T09:41:56.060Z OK [en] A faster design workflow: free PNG to WebP Converter  -> https://www.pinterest.com/pin/248120260718226920/
+2026-12-26T09:42:01.248Z OK [es] Convertir PNG a WebP gratis que funciona en tu navegador  -> https://www.pinterest.com/pin/248120260718226921/
+2026-12-26T09:42:06.334Z OK [de] PNG in WebP umwandeln – läuft direkt im Browser  -> https://www.pinterest.com/pin/248120260718226922/
+2026-12-26T09:42:11.475Z OK [fr] Convertir PNG en WebP gratuit, directement dans le navigateur  -> https://www.pinterest.com/pin/248120260718226923/
+2026-12-26T09:42:16.641Z OK [it] Convertire PNG in WebP gratuito, direttamente nel browser  -> https://www.pinterest.com/pin/248120260718226924/
+2026-12-26T09:42:21.704Z OK [ar] أنجزها في ثوانٍ مع تحويل PNG إلى WebP  -> https://www.pinterest.com/pin/248120260718226926/
+2026-12-26T09:42:26.847Z OK [en] The SSL Checker pros use, free  -> https://www.pinterest.com/pin/248120260718226927/
+2026-12-26T09:42:32.022Z OK [es] El Comprobador SSL que usan los pros, gratis  -> https://www.pinterest.com/pin/248120260718226928/
+2026-12-26T09:42:37.278Z OK [de] Das SSL Check, das Profis nutzen – gratis  -> https://www.pinterest.com/pin/248120260718226930/
+2026-12-26T09:42:42.397Z OK [fr] Le Vérificateur SSL des pros, gratuit  -> https://www.pinterest.com/pin/248120260718226931/
+2026-12-26T09:42:47.595Z OK [it] Il Controllo SSL dei professionisti, gratis  -> https://www.pinterest.com/pin/248120260718226932/
+2026-12-26T09:42:52.712Z OK [ar] فاحص SSL الذي يستخدمه المحترفون، مجاناً  -> https://www.pinterest.com/pin/248120260718226934/
