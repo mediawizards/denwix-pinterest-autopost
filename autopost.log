@@ -1,76 +1,3 @@
-2026-11-16T11:00:42.123Z FAIL [ar] حاسبة معدل التحويل: مجاني وبدون تسجيل: fetch failed
-2026-11-16T11:29:24.654Z SKIP (bohat purani) [en] Free Open Graph Generator: Want better link previews on social media?
-2026-11-16T11:29:25.714Z SKIP (bohat purani) [es] Generador de Open Graph: gratis y sin registro
-2026-11-16T11:29:25.715Z SKIP (bohat purani) [de] Open-Graph-Generator: kostenlos und ohne Anmeldung
-2026-11-16T11:29:25.715Z SKIP (bohat purani) [fr] Générateur Open Graph : gratuit et sans inscription
-2026-11-16T11:29:25.798Z SKIP (bohat purani) [it] Generatore Open Graph: gratis e senza registrazione
-2026-11-16T11:29:25.799Z SKIP (bohat purani) [ar] يكتب مولّد Open Graph هذا كتلة og: التي تتحكم في شكل رابطك في محادثة أو خلاصة أو رسالة.
-2026-11-16T11:29:34.667Z FAIL [en] Free Conversion Rate Calculator: Visitors. Conversions. Rate. That simple!: fetch failed
-2026-11-16T11:29:49.985Z FAIL [es] Calcular tasa de conversión: gratis y sin registro: fetch failed
-2026-11-16T11:29:54.045Z FAIL [de] Conversion-Rate-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T11:29:58.518Z FAIL [fr] Calculateur de taux de conversion : gratuit et sans inscription: fetch failed
-2026-11-16T11:30:02.550Z FAIL [it] Calcolatore del tasso di conversione: gratis e senza registrazione: fetch failed
-2026-11-16T11:30:06.596Z FAIL [ar] حاسبة معدل التحويل: مجاني وبدون تسجيل: fetch failed
-2026-11-16T11:30:21.303Z FAIL [en] Free CPM CPC Calculator: Tired of redoing the same ad math?: fetch failed
-2026-11-16T11:30:25.316Z FAIL [es] Calcular CPM: gratis y sin registro: fetch failed
-2026-11-16T11:30:29.322Z FAIL [de] CPM-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T11:30:33.335Z FAIL [fr] Calculateur de CPM : gratuit et sans inscription: fetch failed
-2026-11-16T11:30:37.353Z FAIL [it] Calcolatore CPM: gratis e senza registrazione: fetch failed
-2026-11-16T11:30:49.397Z FAIL [ar] حاسبة CPM: مجاني وبدون تسجيل: fetch failed
-2026-11-16T11:58:21.500Z FAIL [en] Free Conversion Rate Calculator: Visitors. Conversions. Rate. That simple!: fetch failed
-2026-11-16T11:58:25.867Z FAIL [es] Calcular tasa de conversión: gratis y sin registro: fetch failed
-2026-11-16T11:58:40.568Z FAIL [de] Conversion-Rate-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T11:58:44.660Z FAIL [fr] Calculateur de taux de conversion : gratuit et sans inscription: fetch failed
-2026-11-16T11:58:48.673Z FAIL [it] Calcolatore del tasso di conversione: gratis e senza registrazione: fetch failed
-2026-11-16T11:58:52.686Z FAIL [ar] حاسبة معدل التحويل: مجاني وبدون تسجيل: fetch failed
-2026-11-16T11:58:56.696Z FAIL [en] Free CPM CPC Calculator: Tired of redoing the same ad math?: fetch failed
-2026-11-16T11:59:11.395Z FAIL [es] Calcular CPM: gratis y sin registro: fetch failed
-2026-11-16T11:59:15.420Z FAIL [de] CPM-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T11:59:30.109Z FAIL [fr] Calculateur de CPM : gratuit et sans inscription: fetch failed
-2026-11-16T11:59:34.125Z FAIL [it] Calcolatore CPM: gratis e senza registrazione: fetch failed
-2026-11-16T11:59:38.176Z FAIL [ar] حاسبة CPM: مجاني وبدون تسجيل: fetch failed
-2026-11-16T12:28:12.622Z FAIL [en] Free Conversion Rate Calculator: Visitors. Conversions. Rate. That simple!: fetch failed
-2026-11-16T12:28:16.883Z FAIL [es] Calcular tasa de conversión: gratis y sin registro: fetch failed
-2026-11-16T12:28:20.923Z FAIL [de] Conversion-Rate-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T12:28:24.976Z FAIL [fr] Calculateur de taux de conversion : gratuit et sans inscription: fetch failed
-2026-11-16T12:28:28.987Z FAIL [it] Calcolatore del tasso di conversione: gratis e senza registrazione: fetch failed
-2026-11-16T12:28:43.744Z FAIL [ar] حاسبة معدل التحويل: مجاني وبدون تسجيل: fetch failed
-2026-11-16T12:28:47.779Z FAIL [en] Free CPM CPC Calculator: Tired of redoing the same ad math?: fetch failed
-2026-11-16T12:28:51.795Z FAIL [es] Calcular CPM: gratis y sin registro: fetch failed
-2026-11-16T12:28:55.814Z FAIL [de] CPM-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T12:28:59.830Z FAIL [fr] Calculateur de CPM : gratuit et sans inscription: fetch failed
-2026-11-16T12:29:14.523Z FAIL [it] Calcolatore CPM: gratis e senza registrazione: fetch failed
-2026-11-16T12:29:18.535Z FAIL [ar] حاسبة CPM: مجاني وبدون تسجيل: fetch failed
-2026-11-16T12:58:10.024Z FAIL [en] Free Conversion Rate Calculator: Visitors. Conversions. Rate. That simple!: fetch failed
-2026-11-16T12:58:25.092Z FAIL [es] Calcular tasa de conversión: gratis y sin registro: fetch failed
-2026-11-16T12:58:29.105Z FAIL [de] Conversion-Rate-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T12:58:33.146Z FAIL [fr] Calculateur de taux de conversion : gratuit et sans inscription: fetch failed
-2026-11-16T12:58:37.166Z FAIL [it] Calcolatore del tasso di conversione: gratis e senza registrazione: fetch failed
-2026-11-16T12:58:51.877Z FAIL [ar] حاسبة معدل التحويل: مجاني وبدون تسجيل: fetch failed
-2026-11-16T12:58:55.889Z FAIL [en] Free CPM CPC Calculator: Tired of redoing the same ad math?: fetch failed
-2026-11-16T12:58:59.905Z FAIL [es] Calcular CPM: gratis y sin registro: fetch failed
-2026-11-16T12:59:03.921Z FAIL [de] CPM-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T12:59:18.626Z FAIL [fr] Calculateur de CPM : gratuit et sans inscription: fetch failed
-2026-11-16T12:59:22.643Z FAIL [it] Calcolatore CPM: gratis e senza registrazione: fetch failed
-2026-11-16T12:59:26.691Z FAIL [ar] حاسبة CPM: مجاني وبدون تسجيل: fetch failed
-2026-11-16T13:28:22.686Z FAIL [en] Free Conversion Rate Calculator: Visitors. Conversions. Rate. That simple!: fetch failed
-2026-11-16T13:28:26.937Z FAIL [es] Calcular tasa de conversión: gratis y sin registro: fetch failed
-2026-11-16T13:28:41.629Z FAIL [de] Conversion-Rate-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T13:28:45.695Z FAIL [fr] Calculateur de taux de conversion : gratuit et sans inscription: fetch failed
-2026-11-16T13:28:49.708Z FAIL [it] Calcolatore del tasso di conversione: gratis e senza registrazione: fetch failed
-2026-11-16T13:28:53.775Z FAIL [ar] حاسبة معدل التحويل: مجاني وبدون تسجيل: fetch failed
-2026-11-16T13:28:57.800Z FAIL [en] Free CPM CPC Calculator: Tired of redoing the same ad math?: fetch failed
-2026-11-16T13:29:01.816Z FAIL [es] Calcular CPM: gratis y sin registro: fetch failed
-2026-11-16T13:29:16.518Z FAIL [de] CPM-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T13:29:20.525Z FAIL [fr] Calculateur de CPM : gratuit et sans inscription: fetch failed
-2026-11-16T13:29:24.540Z FAIL [it] Calcolatore CPM: gratis e senza registrazione: fetch failed
-2026-11-16T13:29:28.600Z FAIL [ar] حاسبة CPM: مجاني وبدون تسجيل: fetch failed
-2026-11-16T13:58:10.158Z FAIL [en] Free Conversion Rate Calculator: Visitors. Conversions. Rate. That simple!: fetch failed
-2026-11-16T13:58:14.370Z FAIL [es] Calcular tasa de conversión: gratis y sin registro: fetch failed
-2026-11-16T13:58:29.130Z FAIL [de] Conversion-Rate-Rechner: kostenlos und ohne Anmeldung: fetch failed
-2026-11-16T13:58:33.172Z FAIL [fr] Calculateur de taux de conversion : gratuit et sans inscription: fetch failed
-2026-11-16T13:58:37.189Z FAIL [it] Calcolatore del tasso di conversione: gratis e senza registrazione: fetch failed
-2026-11-16T13:58:51.941Z FAIL [ar] حاسبة معدل التحويل: مجاني وبدون تسجيل: fetch failed
 2026-11-16T13:58:55.957Z FAIL [en] Free CPM CPC Calculator: Tired of redoing the same ad math?: fetch failed
 2026-11-16T13:58:59.970Z FAIL [es] Calcular CPM: gratis y sin registro: fetch failed
 2026-11-16T13:59:14.661Z FAIL [de] CPM-Rechner: kostenlos und ohne Anmeldung: fetch failed
@@ -4997,3 +4924,76 @@
 2026-12-21T01:04:07.905Z Abhi koi pin post karne ka waqt nahi.
 2026-12-21T07:06:44.777Z Abhi koi pin post karne ka waqt nahi.
 2026-12-21T16:48:39.270Z Abhi koi pin post karne ka waqt nahi.
+2026-12-26T07:38:15.388Z CHECK OK: official_denwix (BUSINESS)
+2026-12-26T07:38:15.986Z SKIP (bohat purani) [en] Marketers, bookmark this free CPM CPC Calculator
+2026-12-26T07:38:15.988Z SKIP (bohat purani) [es] Calcular CPM gratis que funciona en tu navegador
+2026-12-26T07:38:15.988Z SKIP (bohat purani) [de] CPM-Rechner – läuft direkt im Browser
+2026-12-26T07:38:15.988Z SKIP (bohat purani) [fr] Calculateur de CPM gratuit, directement dans le navigateur
+2026-12-26T07:38:15.988Z SKIP (bohat purani) [it] Calcolatore CPM gratuito, direttamente nel browser
+2026-12-26T07:38:15.988Z SKIP (bohat purani) [ar] حاسبة CPM مجاني يعمل في متصفحك
+2026-12-26T07:38:15.988Z SKIP (bohat purani) [en] The JavaScript Minifier pros use, free
+2026-12-26T07:38:15.988Z SKIP (bohat purani) [es] El Minificar JavaScript que usan los pros, gratis
+2026-12-26T07:38:15.988Z SKIP (bohat purani) [de] Das JavaScript minify, das Profis nutzen – gratis
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [fr] Le Minificateur JavaScript des pros, gratuit
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [it] Il Minificatore JavaScript dei professionisti, gratis
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [ar] تصغير JavaScript الذي يستخدمه المحترفون، مجاناً
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [en] Email marketers, save this free Email Signature Generator
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [es] Hazlo en segundos con Generador de firma de correo
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [de] E-Mail-Signatur-Generator – läuft direkt im Browser
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [fr] En quelques secondes avec Générateur de signature mail
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [it] Fatto in pochi secondi con Generatore di firma email
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [ar] أنجزها في ثوانٍ مع إنشاء توقيع البريد الإلكتروني
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [en] The CSS Minifier pros use, free
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [es] El Minificar CSS que usan los pros, gratis
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [de] Das CSS minify: CSS minifizieren, das Profis nutzen – gratis
+2026-12-26T07:38:15.989Z SKIP (bohat purani) [fr] Le Minificateur CSS des pros, gratuit
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [it] Il Minificatore CSS dei professionisti, gratis
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [ar] تصغير CSS الذي يستخدمه المحترفون، مجاناً
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [en] Email marketers, save this free Gmail Variations Generator
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [es] Trucos Gmail: generador de variaciones gratis que funciona en tu navegador
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [de] Gmail Alias Generator – läuft direkt im Browser
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [fr] Générateur de variations Gmail gratuit, directement dans le navigateur
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [it] Generatore di variazioni Gmail gratuito, direttamente nel browser
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [ar] مولد عناوين جيميل مجاني يعمل في متصفحك
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [en] The JSON Formatter pros use, free
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [es] El Formateador JSON que usan los pros, gratis
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [de] Das JSON Formatter, das Profis nutzen – gratis
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [fr] Le Formateur JSON des pros, gratuit
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [it] Il Formattatore JSON dei professionisti, gratis
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [ar] منسّق JSON الذي يستخدمه المحترفون، مجاناً
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [en] Email marketers, save this free HTML Email Previewer
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [es] Previsualizador de correo HTML gratis que funciona en tu navegador
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [de] HTML-E-Mail-Vorschau – läuft direkt im Browser
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [fr] Prévisualisation d’e-mail HTML gratuit, directement dans le navigateur
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [it] Anteprima email HTML gratuito, direttamente nel browser
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [ar] أنجزها في ثوانٍ مع معاينة بريد HTML
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [en] The Regex Tester pros use, free
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [es] El Regex: probador de expresiones regulares que usan los pros, gratis
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [de] Das Regex-Tester, das Profis nutzen – gratis
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [fr] Le Testeur de regex des pros, gratuit
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [it] Il Tester regex dei professionisti, gratis
+2026-12-26T07:38:15.990Z SKIP (bohat purani) [ar] اختبار التعابير النمطية الذي يستخدمه المحترفون، مجاناً
+2026-12-26T07:38:15.991Z SKIP (bohat purani) [en] The SQL Formatter pros use, free
+2026-12-26T07:38:15.991Z SKIP (bohat purani) [es] El Formateador SQL que usan los pros, gratis
+2026-12-26T07:38:15.991Z SKIP (bohat purani) [de] Das SQL Formatter, das Profis nutzen – gratis
+2026-12-26T07:38:15.991Z SKIP (bohat purani) [fr] Le Formateur SQL des pros, gratuit
+2026-12-26T07:38:15.991Z SKIP (bohat purani) [it] Il Formattatore SQL dei professionisti, gratis
+2026-12-26T07:38:15.991Z SKIP (bohat purani) [ar] منسق SQL الذي يستخدمه المحترفون، مجاناً
+2026-12-26T07:38:15.991Z SKIP (bohat purani) [en] VIDEO Free DMARC SPF Generator: Get your result in seconds
+2026-12-26T07:38:15.991Z SKIP (bohat purani) [es] VIDEO DMARC generator gratis: Obtén el resultado en segundos
+2026-12-26T07:38:15.991Z SKIP (bohat purani) [de] VIDEO DMARC-Generator kostenlos: Ergebnis in Sekunden
+2026-12-26T07:38:15.991Z SKIP (bohat purani) [fr] VIDEO Générateur d’enregistrement DMARC gratuit : Obtenez le résultat en quelques secondes
+2026-12-26T07:42:41.492Z OK [it] VIDEO Generatore di record DMARC gratis: Ottieni il risultato in pochi secondi  -> https://www.pinterest.com/pin/248120260718226402/
+2026-12-26T07:43:38.941Z OK [ar] VIDEO مولد عناوين جيميل مجاناً: احصل على النتيجة خلال ثوانٍ  -> https://www.pinterest.com/pin/248120260718226414/
+2026-12-26T07:43:44.144Z OK [en] Email marketers, save this free DMARC SPF Generator  -> https://www.pinterest.com/pin/248120260718226417/
+2026-12-26T07:43:49.360Z OK [es] Hazlo en segundos con DMARC generator  -> https://www.pinterest.com/pin/248120260718226426/
+2026-12-26T07:43:54.523Z OK [de] DMARC-Generator – läuft direkt im Browser  -> https://www.pinterest.com/pin/248120260718226435/
+2026-12-26T07:43:59.691Z OK [fr] Générateur d’enregistrement DMARC gratuit, directement dans le navigateur  -> https://www.pinterest.com/pin/248120260718226436/
+2026-12-26T07:44:04.981Z OK [it] Generatore di record DMARC gratuito, direttamente nel browser  -> https://www.pinterest.com/pin/248120260718226439/
+2026-12-26T07:44:10.249Z OK [ar] أنجزها في ثوانٍ مع مولّد سجلات DMARC  -> https://www.pinterest.com/pin/248120260718226441/
+2026-12-26T07:44:15.554Z OK [en] The Word Counter pros use, free  -> https://www.pinterest.com/pin/248120260718226445/
+2026-12-26T07:44:20.870Z OK [es] El Contador de palabras que usan los pros, gratis  -> https://www.pinterest.com/pin/248120260718226449/
+2026-12-26T07:44:26.128Z OK [de] Das Wortzähler, das Profis nutzen – gratis  -> https://www.pinterest.com/pin/248120260718226450/
+2026-12-26T07:44:31.343Z OK [fr] Le Compteur de mots des pros, gratuit  -> https://www.pinterest.com/pin/248120260718226451/
+2026-12-26T07:44:36.581Z OK [it] Il Contatore di parole dei professionisti, gratis  -> https://www.pinterest.com/pin/248120260718226454/
+2026-12-26T07:44:41.717Z OK [ar] عدّاد الكلمات الذي يستخدمه المحترفون، مجاناً  -> https://www.pinterest.com/pin/248120260718226455/
