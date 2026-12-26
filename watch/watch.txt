@@ -1,5 +1,5 @@
 # repo workflow-file max-hours-since-last-success
-denwix-bot-runner bot.yml 2
+denwix-bot-runner bot.yml 3
 denwix-pinterest-autopost autopost.yml 14
 denwix-neocities-guides daily.yml 36
 denwix-neocities-guides firebase.yml 36
