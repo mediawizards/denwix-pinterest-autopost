@@ -470,7 +470,14 @@
     "https://denwix.com/wp-content/uploads/pins/de/readability-score-checker-06.jpg|2027-01-02T14:00:00": "248120260718304287",
     "https://denwix.com/wp-content/uploads/pins/fr/readability-score-checker-06.jpg|2027-01-02T14:00:00": "248120260718304288",
     "https://denwix.com/wp-content/uploads/pins/it/readability-score-checker-06.jpg|2027-01-02T14:00:00": "248120260718304289",
-    "https://denwix.com/wp-content/uploads/pins/ar/readability-score-checker-06.jpg|2027-01-02T14:00:00": "248120260718304292"
+    "https://denwix.com/wp-content/uploads/pins/ar/readability-score-checker-06.jpg|2027-01-02T14:00:00": "248120260718304292",
+    "v|it|it-email-signature-generator-v3|2027-01-02T12:00:00": "248120260718306255",
+    "https://denwix.com/wp-content/uploads/pins/en/javascript-minifier-55.jpg|2027-01-02T17:00:00": "248120260718306257",
+    "https://denwix.com/wp-content/uploads/pins/es/javascript-minifier-55.jpg|2027-01-02T17:00:00": "248120260718306258",
+    "https://denwix.com/wp-content/uploads/pins/de/javascript-minifier-55.jpg|2027-01-02T17:00:00": "248120260718306259",
+    "https://denwix.com/wp-content/uploads/pins/fr/javascript-minifier-55.jpg|2027-01-02T17:00:00": "248120260718306260",
+    "https://denwix.com/wp-content/uploads/pins/it/javascript-minifier-55.jpg|2027-01-02T17:00:00": "248120260718306261",
+    "https://denwix.com/wp-content/uploads/pins/ar/javascript-minifier-55.jpg|2027-01-02T17:00:00": "248120260718306263"
   },
   "failed": {
     "https://denwix.com/wp-content/uploads/pins/en/xml-sitemap-generator-01.jpg|2026-11-07T08:00:00": 1,
@@ -635,7 +642,7 @@
     "https://denwix.com/wp-content/uploads/pins/de/lsi-keyword-generator-53.jpg|2026-12-17T11:00:00": 95,
     "https://denwix.com/wp-content/uploads/pins/de/serp-snippet-preview-05.jpg|2026-12-17T14:00:00": 95,
     "https://denwix.com/wp-content/uploads/pins/de/readability-score-checker-53.jpg|2026-12-17T17:00:00": 95,
-    "v|it|it-email-signature-generator-v3|2027-01-02T12:00:00": 1
+    "v|ar|ar-html-email-previewer-v2|2027-01-02T18:00:00": 1
   },
   "skipped": {
     "https://denwix.com/wp-content/uploads/pins/en/seo-checker-01.jpg|2026-11-06T05:00:00": "2026-11-08T05:28:08.387Z",
@@ -2037,7 +2044,5 @@
     "أدوات مجانية للمطورين": "248120329409879964"
   },
   "boardsLoaded": false,
-  "media": {
-    "v|it|it-email-signature-generator-v3|2027-01-02T12:00:00": "4176654511072767936"
-  }
+  "media": {}
 }
